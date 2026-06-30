@@ -1,0 +1,112 @@
+/* Gantt Chart - Task Bars and Status Colors */
+
+.task-bar-container {
+    position: absolute;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0;
+    gap: 0;
+}
+
+.task-bar-container:hover .task-date-range {
+    opacity: 1;
+}
+
+.task-bar {
+    height: 32px;
+    border-radius: 4px;
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+    padding: 0;
+    font-size: 11px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 30px;
+    user-select: none;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.task-progress-fill {
+    display: flex;
+    height: 100%;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.5);
+    transition: width 0.3s ease;
+}
+
+.task-bar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 5;
+}
+
+.task-bar:active {
+    transform: translateY(-1px);
+}
+
+/* Task Bar Status Colors */
+.task-bar.completed {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.task-bar.in-progress {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+}
+
+.task-bar.pending {
+    background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.task-bar.overdue {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.task-bar.dragging {
+    opacity: 0.7;
+    cursor: grabbing;
+}
+
+.task-date-range {
+    font-size: 10px;
+    color: #64748b;
+    white-space: nowrap;
+    text-align: center;
+    letter-spacing: 0.3px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+    background: white;
+    padding: 4px 6px;
+    border-radius: 3px;
+    border: 1px solid #e2e8f0;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+/* Enhanced task bar hover effect */
+.task-bar::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 4px 0 0 4px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.task-bar:hover::before {
+    opacity: 1;
+}

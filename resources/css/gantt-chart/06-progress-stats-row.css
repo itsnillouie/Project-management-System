@@ -1,0 +1,22 @@
+/* Gantt Chart - Progress & Stats Row Layout */
+
+.progress-stats-row {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 12px;
+    margin-bottom: 16px;
+    align-items: stretch;
+}
+
+@media (max-width: 1200px) {
+    .progress-stats-row {
+        grid-template-columns: 1fr 1.2fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .progress-stats-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+}

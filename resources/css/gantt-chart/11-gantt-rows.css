@@ -1,0 +1,154 @@
+/* Gantt Chart - Gantt Rows and Task Information */
+
+.gantt-row {
+    display: flex;
+    border-bottom: 1px solid #eef0f5;
+    min-height: 36px;
+    transition: background var(--transition-fast), box-shadow 0.2s ease;
+    width: 100%;
+    align-items: stretch;
+    position: relative;
+}
+
+.gantt-row:hover {
+    background: #f8fafd;
+    box-shadow: inset 1px 0 0 rgba(15, 23, 42, 0.05);
+}
+
+.gantt-row.project-row {
+    background: linear-gradient(to right, #f0f4f9 0%, #ffffff 100%);
+    font-weight: 600;
+    border-top: 2px solid #e2e8f0;
+    min-height: 42px;
+}
+
+.gantt-row.project-row:hover {
+    background: linear-gradient(to right, #e9eef5 0%, #f8fafc 100%);
+}
+
+.gantt-row.project-row .gantt-task-column {
+    font-weight: 700;
+    color: #1e293b;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+}
+
+.gantt-task-info {
+    width: 250px;
+    min-width: 250px;
+    max-width: 250px;
+    flex: 0 0 250px;
+    padding: 6px 10px;
+    border-right: 1px solid #eef0f5;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.task-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+    line-height: 1.3;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+}
+
+.task-meta {
+    font-size: 10px;
+    color: #64748b;
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.meta-item strong {
+    color: #475569;
+    font-weight: 600;
+}
+
+.task-badge {
+    font-size: 9px;
+    padding: 3px 6px;
+    border-radius: 3px;
+    background: #e8ecf1;
+    color: #64748b;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    font-weight: 500;
+    margin-left: auto;
+}
+
+.project-actions {
+    display: flex;
+    gap: var(--space-sm);
+    margin-top: var(--space-sm);
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+    background: white;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.btn-sm:hover {
+    background: #f1f5f9;
+}
+
+.gantt-timeline {
+    flex: 1;
+    display: flex;
+    position: relative;
+    background: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 59px,
+        #f1f5f9 59px,
+        #f1f5f9 60px
+    );
+    min-width: 0;
+    overflow: hidden;
+    align-items: center;
+}
+
+/* View-specific gradients for timeline alignment */
+.gantt-row.month-view .gantt-timeline {
+    background: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 39px,
+        #f1f5f9 39px,
+        #f1f5f9 40px
+    );
+}
+
+.gantt-row.quarter-view .gantt-timeline {
+    background: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 24px,
+        #f1f5f9 24px,
+        #f1f5f9 25px
+    );
+}

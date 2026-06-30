@@ -1,0 +1,128 @@
+/* Gantt Chart - Timeline Header and Day Labels */
+
+.timeline-header {
+    display: flex;
+    position: sticky;
+    top: 0;
+    background: linear-gradient(to right, #ffffff 0%, #f9fafb 50%, #ffffff 100%);
+    z-index: 10;
+    width: 100%;
+    border-bottom: 2px solid #e2e8f0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.gantt-task-column {
+    width: 250px;
+    min-width: 250px;
+    max-width: 250px;
+    padding: 8px 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--text-primary);
+    border-right: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #64748b;
+    flex: 0 0 250px;
+}
+
+.timeline-days {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+    min-width: 0;
+    background: linear-gradient(to right, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.8));
+    padding: 0;
+    margin: 0;
+}
+
+.timeline-day {
+    width: 60px;
+    min-width: 60px;
+    flex:  0 0 60px;
+    text-align: center;
+    padding: 6px 0;
+    font-size: 11px;
+    color: #64748b;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    user-select: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+    box-sizing: border-box;
+}
+
+.timeline-day small {
+    font-size: 10px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+/* View-specific sizing */
+.timeline-day.month-view {
+    width: 40px;
+    min-width: 40px;
+    flex: 0 0 40px;
+    font-size: 10px;
+    padding: 10px 0;
+    box-sizing: border-box;
+}
+
+.timeline-day.month-view small {
+    font-size: 8px;
+}
+
+.timeline-day.quarter-view {
+    width: 25px;
+    min-width: 25px;
+    flex: 0 0 25px;
+    font-size: 9px;
+    padding: 8px 0;
+    box-sizing: border-box;
+}
+
+.timeline-day.quarter-view small {
+    font-size: 7px;
+}
+
+.timeline-day:hover {
+    background: rgba(15, 23, 42, 0.04);
+    color: #1e293b;
+    font-weight: 700;
+}
+
+.timeline-day.weekend {
+    background: rgba(100, 116, 139, 0.06);
+    color: #78909c;
+}
+
+.timeline-day.weekend small {
+    color: #90a4ae;
+}
+
+.timeline-day.today {
+    background: linear-gradient(135deg, rgba(3, 105, 161, 0.12) 0%, rgba(3, 105, 161, 0.08) 100%);
+    color: #0369a1;
+    font-weight: 800;
+    position: relative;
+}
+
+.timeline-day.today::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 8px;
+    height: 2px;
+    background: #0369a1;
+    border-radius: 1px;
+}

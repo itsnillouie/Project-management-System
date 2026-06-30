@@ -1,0 +1,31 @@
+/* Gantt Chart - Dependency Lines */
+
+.dependency-line {
+    position: absolute;
+    height: 2px;
+    background: var(--gray-400);
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    z-index: 2;
+}
+
+.dependency-line::before,
+.dependency-line::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: var(--gray-400);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.dependency-line::before {
+    left: -3px;
+}
+
+.dependency-line::after {
+    right: -3px;
+}

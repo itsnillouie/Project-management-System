@@ -1,0 +1,39 @@
+// vite.config.js
+import { defineConfig } from "file:///C:/laragon/www/project-management-system%20-%20Copy/node_modules/vite/dist/node/index.js";
+import laravel from "file:///C:/laragon/www/project-management-system%20-%20Copy/node_modules/laravel-vite-plugin/dist/index.js";
+import html from "file:///C:/laragon/www/project-management-system%20-%20Copy/node_modules/@rollup/plugin-html/dist/es/index.js";
+import { glob } from "file:///C:/laragon/www/project-management-system%20-%20Copy/node_modules/glob/dist/esm/index.js";
+function GetFilesArray(query) {
+  return glob.sync(query);
+}
+var pageJsFiles = GetFilesArray("resources/assets/js/*.js");
+var vendorJsFiles = GetFilesArray("resources/assets/vendor/js/*.js");
+var LibsJsFiles = GetFilesArray("resources/assets/vendor/libs/**/*.js");
+var CoreScssFiles = GetFilesArray("resources/assets/vendor/scss/**/!(_)*.scss");
+var LibsScssFiles = GetFilesArray("resources/assets/vendor/libs/**/!(_)*.scss");
+var LibsCssFiles = GetFilesArray("resources/assets/vendor/libs/**/*.css");
+var FontsScssFiles = GetFilesArray("resources/assets/vendor/fonts/!(_)*.scss");
+var vite_config_default = defineConfig({
+  plugins: [
+    laravel({
+      input: [
+        "resources/css/app.css",
+        "resources/assets/css/demo.css",
+        "resources/js/app.js",
+        ...pageJsFiles,
+        ...vendorJsFiles,
+        ...LibsJsFiles,
+        ...CoreScssFiles,
+        ...LibsScssFiles,
+        ...LibsCssFiles,
+        ...FontsScssFiles
+      ],
+      refresh: true
+    }),
+    html()
+  ]
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcuanMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJDOlxcXFxsYXJhZ29uXFxcXHd3d1xcXFxwcm9qZWN0LW1hbmFnZW1lbnQtc3lzdGVtIC0gQ29weVwiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9maWxlbmFtZSA9IFwiQzpcXFxcbGFyYWdvblxcXFx3d3dcXFxccHJvamVjdC1tYW5hZ2VtZW50LXN5c3RlbSAtIENvcHlcXFxcdml0ZS5jb25maWcuanNcIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfaW1wb3J0X21ldGFfdXJsID0gXCJmaWxlOi8vL0M6L2xhcmFnb24vd3d3L3Byb2plY3QtbWFuYWdlbWVudC1zeXN0ZW0lMjAtJTIwQ29weS92aXRlLmNvbmZpZy5qc1wiO2ltcG9ydCB7IGRlZmluZUNvbmZpZyB9IGZyb20gJ3ZpdGUnO1xuaW1wb3J0IGxhcmF2ZWwgZnJvbSAnbGFyYXZlbC12aXRlLXBsdWdpbic7XG5pbXBvcnQgaHRtbCBmcm9tICdAcm9sbHVwL3BsdWdpbi1odG1sJztcbmltcG9ydCB7IGdsb2IgfSBmcm9tICdnbG9iJztcblxuLyoqXG4gKiBHZXQgRmlsZXMgZnJvbSBhIGRpcmVjdG9yeVxuICogQHBhcmFtIHtzdHJpbmd9IHF1ZXJ5XG4gKiBAcmV0dXJucyBhcnJheVxuICovXG5mdW5jdGlvbiBHZXRGaWxlc0FycmF5KHF1ZXJ5KSB7XG4gIHJldHVybiBnbG9iLnN5bmMocXVlcnkpO1xufVxuLyoqXG4gKiBKcyBGaWxlc1xuICovXG4vLyBQYWdlIEpTIEZpbGVzXG5jb25zdCBwYWdlSnNGaWxlcyA9IEdldEZpbGVzQXJyYXkoJ3Jlc291cmNlcy9hc3NldHMvanMvKi5qcycpO1xuXG4vLyBQcm9jZXNzaW5nIFZlbmRvciBKUyBGaWxlc1xuY29uc3QgdmVuZG9ySnNGaWxlcyA9IEdldEZpbGVzQXJyYXkoJ3Jlc291cmNlcy9hc3NldHMvdmVuZG9yL2pzLyouanMnKTtcblxuLy8gUHJvY2Vzc2luZyBMaWJzIEpTIEZpbGVzXG5jb25zdCBMaWJzSnNGaWxlcyA9IEdldEZpbGVzQXJyYXkoJ3Jlc291cmNlcy9hc3NldHMvdmVuZG9yL2xpYnMvKiovKi5qcycpO1xuXG4vKipcbiAqIFNjc3MgRmlsZXNcbiAqL1xuLy8gUHJvY2Vzc2luZyBDb3JlLCBUaGVtZXMgJiBQYWdlcyBTY3NzIEZpbGVzXG5jb25zdCBDb3JlU2Nzc0ZpbGVzID0gR2V0RmlsZXNBcnJheSgncmVzb3VyY2VzL2Fzc2V0cy92ZW5kb3Ivc2Nzcy8qKi8hKF8pKi5zY3NzJyk7XG5cbi8vIFByb2Nlc3NpbmcgTGlicyBTY3NzICYgQ3NzIEZpbGVzXG5jb25zdCBMaWJzU2Nzc0ZpbGVzID0gR2V0RmlsZXNBcnJheSgncmVzb3VyY2VzL2Fzc2V0cy92ZW5kb3IvbGlicy8qKi8hKF8pKi5zY3NzJyk7XG5jb25zdCBMaWJzQ3NzRmlsZXMgPSBHZXRGaWxlc0FycmF5KCdyZXNvdXJjZXMvYXNzZXRzL3ZlbmRvci9saWJzLyoqLyouY3NzJyk7XG5cbi8vIFByb2Nlc3NpbmcgRm9udHMgU2NzcyBGaWxlc1xuY29uc3QgRm9udHNTY3NzRmlsZXMgPSBHZXRGaWxlc0FycmF5KCdyZXNvdXJjZXMvYXNzZXRzL3ZlbmRvci9mb250cy8hKF8pKi5zY3NzJyk7XG5cbmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7XG4gIHBsdWdpbnM6IFtcbiAgICBsYXJhdmVsKHtcbiAgICAgIGlucHV0OiBbXG4gICAgICAgICdyZXNvdXJjZXMvY3NzL2FwcC5jc3MnLFxuICAgICAgICAncmVzb3VyY2VzL2Fzc2V0cy9jc3MvZGVtby5jc3MnLFxuICAgICAgICAncmVzb3VyY2VzL2pzL2FwcC5qcycsXG4gICAgICAgIC4uLnBhZ2VKc0ZpbGVzLFxuICAgICAgICAuLi52ZW5kb3JKc0ZpbGVzLFxuICAgICAgICAuLi5MaWJzSnNGaWxlcyxcbiAgICAgICAgLi4uQ29yZVNjc3NGaWxlcyxcbiAgICAgICAgLi4uTGlic1Njc3NGaWxlcyxcbiAgICAgICAgLi4uTGlic0Nzc0ZpbGVzLFxuICAgICAgICAuLi5Gb250c1Njc3NGaWxlc1xuICAgICAgXSxcbiAgICAgIHJlZnJlc2g6IHRydWVcbiAgICB9KSxcbiAgICBodG1sKClcbiAgXVxufSk7XG4iXSwKICAibWFwcGluZ3MiOiAiO0FBQTJVLFNBQVMsb0JBQW9CO0FBQ3hXLE9BQU8sYUFBYTtBQUNwQixPQUFPLFVBQVU7QUFDakIsU0FBUyxZQUFZO0FBT3JCLFNBQVMsY0FBYyxPQUFPO0FBQzVCLFNBQU8sS0FBSyxLQUFLLEtBQUs7QUFDeEI7QUFLQSxJQUFNLGNBQWMsY0FBYywwQkFBMEI7QUFHNUQsSUFBTSxnQkFBZ0IsY0FBYyxpQ0FBaUM7QUFHckUsSUFBTSxjQUFjLGNBQWMsc0NBQXNDO0FBTXhFLElBQU0sZ0JBQWdCLGNBQWMsNENBQTRDO0FBR2hGLElBQU0sZ0JBQWdCLGNBQWMsNENBQTRDO0FBQ2hGLElBQU0sZUFBZSxjQUFjLHVDQUF1QztBQUcxRSxJQUFNLGlCQUFpQixjQUFjLDBDQUEwQztBQUUvRSxJQUFPLHNCQUFRLGFBQWE7QUFBQSxFQUMxQixTQUFTO0FBQUEsSUFDUCxRQUFRO0FBQUEsTUFDTixPQUFPO0FBQUEsUUFDTDtBQUFBLFFBQ0E7QUFBQSxRQUNBO0FBQUEsUUFDQSxHQUFHO0FBQUEsUUFDSCxHQUFHO0FBQUEsUUFDSCxHQUFHO0FBQUEsUUFDSCxHQUFHO0FBQUEsUUFDSCxHQUFHO0FBQUEsUUFDSCxHQUFHO0FBQUEsUUFDSCxHQUFHO0FBQUEsTUFDTDtBQUFBLE1BQ0EsU0FBUztBQUFBLElBQ1gsQ0FBQztBQUFBLElBQ0QsS0FBSztBQUFBLEVBQ1A7QUFDRixDQUFDOyIsCiAgIm5hbWVzIjogW10KfQo=

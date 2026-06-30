@@ -1,0 +1,438 @@
+/* Gantt Chart - Dark Mode Overrides */
+/* Uses the Deep Ocean theme palette from the main app */
+
+html.dark-mode .gantt-wrapper,
+html[data-theme='dark'] .gantt-wrapper {
+    background: #132d44;
+    box-shadow: 0 4px 20px rgba(84, 153, 255, 0.15);
+}
+
+/* Header */
+html.dark-mode .header h1,
+html[data-theme='dark'] .header h1 {
+    color: #d4e8f0;
+}
+
+html.dark-mode .header .subtitle,
+html[data-theme='dark'] .header .subtitle {
+    color: #7a9fb8;
+}
+
+/* Date picker */
+html.dark-mode .date-range-picker,
+html[data-theme='dark'] .date-range-picker {
+    background: #1a3a52;
+    border-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .nav-btn,
+html[data-theme='dark'] .nav-btn {
+    background: #132d44;
+    border-color: rgba(84, 153, 255, 0.2);
+    color: #d4e8f0;
+}
+
+html.dark-mode .nav-btn:hover,
+html[data-theme='dark'] .nav-btn:hover {
+    background: #1f4f6f;
+    border-color: rgba(84, 153, 255, 0.4);
+}
+
+/* Stats cards */
+html.dark-mode .stat-card,
+html[data-theme='dark'] .stat-card {
+    background: #132d44 !important;
+}
+
+html.dark-mode .stat-card.to-do,
+html[data-theme='dark'] .stat-card.to-do {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15) 0%, rgba(59, 130, 246, 0.05) 100%) !important;
+    box-shadow: inset 0 0 20px rgba(59, 130, 246, 0.08), 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+html.dark-mode .stat-card.in-progress,
+html[data-theme='dark'] .stat-card.in-progress {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, rgba(245, 158, 11, 0.05) 100%) !important;
+    box-shadow: inset 0 0 20px rgba(245, 158, 11, 0.08), 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+html.dark-mode .stat-card.blocked,
+html[data-theme='dark'] .stat-card.blocked {
+    background: linear-gradient(135deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%) !important;
+    box-shadow: inset 0 0 20px rgba(239, 68, 68, 0.08), 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+html.dark-mode .stat-card.completed,
+html[data-theme='dark'] .stat-card.completed {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(16, 185, 129, 0.05) 100%) !important;
+    box-shadow: inset 0 0 20px rgba(16, 185, 129, 0.08), 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+html.dark-mode .stat-label,
+html[data-theme='dark'] .stat-label {
+    color: #d4e8f0;
+}
+
+html.dark-mode .stat-value,
+html[data-theme='dark'] .stat-value {
+    color: #d4e8f0;
+}
+
+/* Categories / legend */
+html.dark-mode .categories,
+html[data-theme='dark'] .categories {
+    background: linear-gradient(135deg, #1a3a52 0%, #132d44 100%);
+    border-color: rgba(84, 153, 255, 0.15);
+}
+
+/* Gantt container and grid */
+html.dark-mode .gantt-container,
+html[data-theme='dark'] .gantt-container {
+    background: linear-gradient(to bottom, #0d1b2a 0%, #132d44 100%);
+    border-color: rgba(84, 153, 255, 0.15);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+html.dark-mode .gantt-grid,
+html[data-theme='dark'] .gantt-grid {
+    background: #132d44;
+}
+
+/* Timeline header */
+html.dark-mode .timeline-header,
+html[data-theme='dark'] .timeline-header {
+    background: linear-gradient(to right, #0d1b2a 0%, #132d44 50%, #0d1b2a 100%);
+    border-bottom-color: rgba(84, 153, 255, 0.2);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+html.dark-mode .gantt-task-column,
+html[data-theme='dark'] .gantt-task-column {
+    color: #7a9fb8;
+    border-right-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .timeline-day,
+html[data-theme='dark'] .timeline-day {
+    color: #7a9fb8;
+    border-right-color: rgba(84, 153, 255, 0.08);
+}
+
+html.dark-mode .timeline-day.today,
+html[data-theme='dark'] .timeline-day.today {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(59, 130, 246, 0.1) 100%);
+    color: #60a5fa;
+}
+
+html.dark-mode .timeline-day.weekend,
+html[data-theme='dark'] .timeline-day.weekend {
+    background: rgba(100, 116, 139, 0.1);
+    color: #64748b;
+}
+
+/* Gantt rows */
+html.dark-mode .gantt-row,
+html[data-theme='dark'] .gantt-row {
+    border-bottom-color: rgba(84, 153, 255, 0.08);
+}
+
+html.dark-mode .gantt-row:hover,
+html[data-theme='dark'] .gantt-row:hover {
+    background: rgba(31, 79, 111, 0.4);
+}
+
+html.dark-mode .gantt-row.project-row,
+html[data-theme='dark'] .gantt-row.project-row {
+    background: linear-gradient(to right, #1a3a52 0%, #132d44 100%);
+    border-top-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .task-name,
+html[data-theme='dark'] .task-name {
+    color: #d4e8f0;
+}
+
+/* Project selector */
+html.dark-mode .project-selector-bar,
+html[data-theme='dark'] .project-selector-bar {
+    background: linear-gradient(135deg, #1a3a52 0%, #132d44 100%);
+    border-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .project-selector-select,
+html[data-theme='dark'] .project-selector-select {
+    background: #1a3a52;
+    color: #d4e8f0;
+    border-color: rgba(84, 153, 255, 0.25);
+}
+
+html.dark-mode .project-selector-select:hover,
+html[data-theme='dark'] .project-selector-select:hover {
+    border-color: rgba(84, 153, 255, 0.4);
+}
+
+html.dark-mode .project-selector-select option,
+html[data-theme='dark'] .project-selector-select option {
+    background: #132d44;
+    color: #d4e8f0;
+}
+
+/* Export button */
+html.dark-mode .export-btn,
+html[data-theme='dark'] .export-btn {
+    background: #132d44;
+    border-color: rgba(84, 153, 255, 0.2);
+    color: #d4e8f0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+html.dark-mode .export-btn:hover,
+html[data-theme='dark'] .export-btn:hover {
+    background: #1f4f6f;
+    border-color: rgba(84, 153, 255, 0.4);
+}
+
+/* Search / filter */
+html.dark-mode .search-filter-bar,
+html[data-theme='dark'] .search-filter-bar {
+    background: #132d44;
+    border-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .search-input,
+html[data-theme='dark'] .search-input {
+    background: #1a3a52;
+    border-color: rgba(84, 153, 255, 0.25);
+    color: #d4e8f0;
+}
+
+html.dark-mode .search-input::placeholder,
+html[data-theme='dark'] .search-input::placeholder {
+    color: #7a9fb8;
+}
+
+/* Modal */
+html.dark-mode .modal-overlay,
+html[data-theme='dark'] .modal-overlay {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+html.dark-mode .modal-content,
+html[data-theme='dark'] .modal-content {
+    background: #132d44;
+    color: #d4e8f0;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+}
+
+/* Modal header */
+html.dark-mode .task-modal-header,
+html[data-theme='dark'] .task-modal-header {
+    background: linear-gradient(135deg, #132d44 0%, #0d1b2a 100%);
+    border-bottom-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .task-modal-header h2,
+html[data-theme='dark'] .task-modal-header h2 {
+    color: #d4e8f0;
+}
+
+html.dark-mode .modal-close-btn,
+html[data-theme='dark'] .modal-close-btn {
+    color: #7a9fb8;
+}
+
+html.dark-mode .modal-close-btn:hover,
+html[data-theme='dark'] .modal-close-btn:hover {
+    background: #1a3a52;
+    color: #d4e8f0;
+}
+
+/* Progress section */
+html.dark-mode .progress-section,
+html[data-theme='dark'] .progress-section {
+    background: linear-gradient(135deg, #1a3a52 0%, #132d44 100%);
+    border-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .progress-percent,
+html[data-theme='dark'] .progress-percent {
+    color: #d4e8f0;
+}
+
+html.dark-mode .progress-label,
+html[data-theme='dark'] .progress-label {
+    color: #7a9fb8;
+}
+
+html.dark-mode .progress-circle-bg,
+html[data-theme='dark'] .progress-circle-bg {
+    stroke: rgba(84, 153, 255, 0.15);
+}
+
+/* Detail cards */
+html.dark-mode .detail-card,
+html[data-theme='dark'] .detail-card {
+    background: #1a3a52;
+    border-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .detail-card:hover,
+html[data-theme='dark'] .detail-card:hover {
+    background: #1f4f6f;
+    border-color: rgba(84, 153, 255, 0.3);
+}
+
+html.dark-mode .detail-label,
+html[data-theme='dark'] .detail-label {
+    color: #7a9fb8;
+}
+
+html.dark-mode .detail-value,
+html[data-theme='dark'] .detail-value {
+    color: #d4e8f0;
+}
+
+/* Description section */
+html.dark-mode .description-section,
+html[data-theme='dark'] .description-section {
+    background: #1a3a52;
+    border-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .description-section h4,
+html[data-theme='dark'] .description-section h4 {
+    color: #7a9fb8;
+}
+
+html.dark-mode .description-section p,
+html[data-theme='dark'] .description-section p {
+    color: #d4e8f0;
+}
+
+/* Modal actions footer */
+html.dark-mode .modal-actions,
+html[data-theme='dark'] .modal-actions {
+    background: #0d1b2a;
+    border-top-color: rgba(84, 153, 255, 0.15);
+}
+
+html.dark-mode .btn-modal-secondary,
+html[data-theme='dark'] .btn-modal-secondary {
+    background: #1a3a52;
+    color: #d4e8f0;
+    border-color: rgba(84, 153, 255, 0.25);
+}
+
+html.dark-mode .btn-modal-secondary:hover,
+html[data-theme='dark'] .btn-modal-secondary:hover {
+    background: #1f4f6f;
+    border-color: rgba(84, 153, 255, 0.4);
+    color: #d4e8f0;
+}
+
+/* Modal form controls (edit mode) */
+html.dark-mode .modal-content .form-control,
+html.dark-mode .modal-content .form-select,
+html.dark-mode .modal-content textarea,
+html[data-theme='dark'] .modal-content .form-control,
+html[data-theme='dark'] .modal-content .form-select,
+html[data-theme='dark'] .modal-content textarea {
+    background: #1a3a52;
+    border-color: rgba(84, 153, 255, 0.25);
+    color: #d4e8f0;
+}
+
+html.dark-mode .modal-content .form-control:focus,
+html.dark-mode .modal-content .form-select:focus,
+html[data-theme='dark'] .modal-content .form-control:focus,
+html[data-theme='dark'] .modal-content .form-select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+html.dark-mode .modal-content .form-control::placeholder,
+html[data-theme='dark'] .modal-content .form-control::placeholder {
+    color: #7a9fb8;
+}
+
+html.dark-mode .modal-content .form-label,
+html[data-theme='dark'] .modal-content .form-label {
+    color: #7a9fb8;
+}
+
+html.dark-mode .modal-content .form-check-label,
+html[data-theme='dark'] .modal-content .form-check-label {
+    color: #d4e8f0;
+}
+
+html.dark-mode .modal-content #assign_roles,
+html.dark-mode .modal-content #edit_roles,
+html[data-theme='dark'] .modal-content #assign_roles,
+html[data-theme='dark'] .modal-content #edit_roles {
+    background: #153149;
+    border-color: rgba(84, 153, 255, 0.25) !important;
+}
+
+html.dark-mode .modal-content .form-check-input,
+html[data-theme='dark'] .modal-content .form-check-input {
+    background-color: transparent;
+    border-color: #7a9fb8;
+}
+
+html.dark-mode .modal-content .form-check-input:checked,
+html[data-theme='dark'] .modal-content .form-check-input:checked {
+    background-color: #3b82f6;
+    border-color: #3b82f6;
+}
+
+html.dark-mode .modal-content .form-check-input:focus,
+html[data-theme='dark'] .modal-content .form-check-input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* Modal scrollbar */
+html.dark-mode .modal-body::-webkit-scrollbar-track,
+html[data-theme='dark'] .modal-body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+html.dark-mode .modal-body::-webkit-scrollbar-thumb,
+html[data-theme='dark'] .modal-body::-webkit-scrollbar-thumb {
+    background: #7a9fb8;
+}
+
+/* Status badges in dark mode - keep their existing colors */
+
+/* Buttons inside gantt */
+html.dark-mode .btn,
+html[data-theme='dark'] .btn {
+    color: #d4e8f0;
+}
+
+/* Day cells in the grid */
+html.dark-mode .day-cell,
+html[data-theme='dark'] .day-cell {
+    border-right-color: rgba(84, 153, 255, 0.05);
+}
+
+html.dark-mode .day-cell.today,
+html[data-theme='dark'] .day-cell.today {
+    background: rgba(59, 130, 246, 0.08);
+}
+
+html.dark-mode .day-cell.weekend,
+html[data-theme='dark'] .day-cell.weekend {
+    background: rgba(100, 116, 139, 0.06);
+}
+
+/* Loading state */
+html.dark-mode .loading-overlay,
+html[data-theme='dark'] .loading-overlay {
+    background: rgba(13, 27, 42, 0.8);
+}
+
+html.dark-mode .loading-text,
+html[data-theme='dark'] .loading-text {
+    color: #d4e8f0;
+}

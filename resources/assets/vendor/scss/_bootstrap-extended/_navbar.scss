@@ -1,0 +1,88 @@
+// Navbar
+// *******************************************************************************
+
+.navbar {
+  z-index: 2;
+
+  .dropdown:focus,
+  .dropdown-toggle:focus {
+    outline: 0;
+  }
+
+  .navbar-toggler {
+    border: none;
+  }
+
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+}
+
+/* ✅ FIXED NAVBAR CONNECTED TO SIDEBAR */
+.layout-navbar,
+.layout-navbar.fixed-top,
+#layout-navbar {
+  position: fixed !important;
+  top: 0 !important;
+  left: 280px !important; // 🔥 adjust if sidebar width changes
+  right: 0 !important;
+  width: calc(100% - 280px) !important;
+  max-width: none !important;
+
+  height: 56px !important;
+  z-index: 3000 !important;
+
+  margin: 0 !important;
+  padding: 0 20px !important;
+
+  display: flex !important;
+  align-items: center !important;
+
+  /* ✅ DARK MODE SUPPORT */
+  background: var(--bs-body-bg) !important;
+  color: var(--bs-body-color) !important;
+
+  border-radius: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--bs-border-color) !important;
+
+  box-shadow: none !important;
+
+  overflow: visible !important;
+}
+
+/* ✅ REMOVE CONTAINER SPACING (fix floating look) */
+.layout-navbar.container,
+.layout-navbar.container-fluid,
+.layout-navbar.container-xxl,
+.layout-navbar .container,
+.layout-navbar .container-fluid,
+.layout-navbar .container-xxl {
+  max-width: none !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* ✅ PUSH CONTENT BELOW NAVBAR */
+.content-wrapper {
+  padding-top: 56px !important;
+}
+
+/* ✅ DROPDOWN FIX */
+.layout-navbar .dropdown-menu {
+  z-index: 5000 !important;
+}
+
+/* ✅ MOBILE FIX */
+@media (max-width: 1199px) {
+  .layout-navbar,
+  .layout-navbar.fixed-top,
+  #layout-navbar {
+    left: 0 !important;
+    width: 100% !important;
+  }
+
+  .content-wrapper {
+    padding-top: 56px !important;
+  }
+} 

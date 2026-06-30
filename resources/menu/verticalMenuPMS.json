@@ -1,0 +1,80 @@
+{
+  "menu": [
+    {
+      "url": "/dashboard",
+      "name": "Project Management",
+      "icon": "menu-icon tf-icons bx bx-home-smile",
+      "slug": "dashboard-project-management"
+    },
+    {
+      "url": "/project-member-monitoring",
+      "name": "Project Member Monitoring",
+      "icon": "menu-icon tf-icons bx bx-user-pin",
+      "slug": "project-member-monitoring"
+    },
+    {
+      "url": "/projects",
+      "name": "Projects",
+      "icon": "menu-icon tf-icons bx bx-layout",
+      "slug": "my-projects"
+    },
+    {
+      "url": "/gantt-chart",
+      "name": "Gantt Chart",
+      "icon": "menu-icon tf-icons bx bx-bar-chart",
+      "slug": "gantt-chart"
+    },
+    {
+      "url": "/ojt-monitoring",
+      "name": "OJT Monitoring",
+      "icon": "menu-icon tf-icons bx-bar-chart-alt",
+      "slug": "ojt-monitoring",
+      "required_roles": ["module.ojt-monitoring.view"]
+    },
+    {
+      "url": "pages/account-settings-account",
+      "name": "Account Settings",
+      "icon": "menu-icon tf-icons bx bx-user",
+      "slug": "pages-account-settings-account"
+    },
+    {
+      "menuHeader": "Maintenance"
+    },
+  {
+      "url": "/user-management",
+      "name": "User Management",
+      "icon": "menu-icon tf-icons bx bx-user-check",
+      "slug": "user-management",
+      "required_roles": ["module.personnel.manage"]
+    },
+    {
+      "name": "Manage Designations",
+      "icon": "menu-icon tf-icons bx bx-user-check",
+      "slug": "manage-designations",
+      "url": "/project-designations",
+      "requires_superadmin": true
+    },
+    {
+      "name": "Manage Divisions & Sections",
+      "icon": "menu-icon tf-icons bx bx-user-check",
+      "slug": "manage-divisions",
+      "url": "/divisions",
+      "requires_superadmin": true
+    },
+   
+    {
+      "name": "OJT Management",
+      "icon": "menu-icon tf-icons bx bx-user-check",
+      "slug": "ojt-management",
+      "url": "/ojt-management",
+      "requires_superadmin": true
+    },
+    {
+      "name": "Manage Default Tasks",
+      "icon": "menu-icon tf-icons bx bx-task",
+      "slug": "manage-default-tasks",
+      "url": "/default-tasks",
+      "requires_superadmin": true
+    }
+  ]
+}

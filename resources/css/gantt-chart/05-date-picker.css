@@ -1,0 +1,83 @@
+/* Gantt Chart - Date Range Picker */
+
+.date-range-picker {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+    padding: 8px 12px;
+    background: #f8fafc;
+    border-radius: var(--radius-lg);
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.date-range-group {
+    display: flex;
+    gap: var(--space-sm);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.date-range-label {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.date-range-select {
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    background: white;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.date-range-select:hover {
+    border-color: var(--primary-color);
+}
+
+.date-range-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.current-date-display {
+    font-size: 14px;
+    color: var(--text-secondary);
+    font-weight: 500;
+    background: white;
+    padding: var(--space-sm) var(--space-lg);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+}
+
+.date-nav-buttons {
+    display: flex;
+    gap: var(--space-sm);
+}
+
+.nav-btn {
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: white;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-btn:hover {
+    background: #f1f5f9;
+    border-color: var(--primary-color);
+}
+
+.nav-btn:active {
+    transform: scale(0.98);
+}

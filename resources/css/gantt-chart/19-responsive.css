@@ -1,0 +1,233 @@
+/* Gantt Chart - Responsive Design */
+
+@media (max-width: 1200px) {
+    .progress-stats-row {
+        grid-template-columns: 1fr 1.2fr;
+    }
+
+    .gantt-task-column,
+    .gantt-task-info {
+        width: 200px;
+        min-width: 200px;
+        max-width: 200px;
+    }
+
+    .timeline-day {
+        width: 50px;
+        min-width: 50px;
+        font-size: 11px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .progress-stats-row {
+        grid-template-columns: 1fr;
+    }
+
+    .gantt-task-column,
+    .gantt-task-info {
+        width: 200px;
+        min-width: 200px;
+        max-width: 200px;
+    }
+
+    .timeline-day {
+        width: 50px;
+        min-width: 50px;
+        font-size: 11px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .gantt-wrapper {
+        margin: var(--space-lg);
+        padding: var(--space-lg);
+    }
+
+    .gantt-container {
+        max-height: 500px;
+        padding: var(--space-lg);
+    }
+
+    .date-range-picker {
+        flex-direction: column;
+        align-items: stretch;
+        gap: var(--space-md);
+    }
+
+    .date-range-group {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .date-nav-buttons {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .gantt-task-column,
+    .gantt-task-info {
+        width: 150px;
+        min-width: 150px;
+        max-width: 150px;
+    }
+
+    .timeline-day {
+        width: 40px;
+        min-width: 40px;
+        font-size: 9px;
+        padding: var(--space-xs) 0;
+    }
+
+    .timeline-day.month-view {
+        width: 35px;
+        min-width: 35px;
+    }
+
+    .timeline-day.quarter-view {
+        width: 20px;
+        min-width: 20px;
+        font-size: 8px;
+    }
+
+    .task-bar {
+        font-size: 10px;
+        padding: 0 8px;
+        height: 30px;
+    }
+
+    .task-meta {
+        font-size: 10px;
+        gap: var(--space-sm);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-md);
+    }
+
+    .task-name {
+        font-size: 12px;
+    }
+
+    .categories {
+        gap: var(--space-lg);
+    }
+
+    .category {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .modal-content {
+        width: 95%;
+        max-width: 100%;
+    }
+
+    .progress-card {
+        padding: var(--space-lg);
+        flex-direction: column;
+        gap: var(--space-sm);
+    }
+
+    .progress-card .percentage {
+        font-size: 36px;
+        margin-bottom: 0;
+    }
+
+    .progress-card .progress-info {
+        text-align: left;
+    }
+}
+
+@media (max-width: 480px) {
+    .gantt-wrapper {
+        margin: var(--space-md);
+        padding: var(--space-md);
+    }
+
+    .gantt-container {
+        max-height: 400px;
+        padding: var(--space-md);
+    }
+
+    .gantt-task-column,
+    .gantt-task-info {
+        width: 120px;
+        min-width: 120px;
+        max-width: 120px;
+    }
+
+    .timeline-day {
+        width: 30px;
+        min-width: 30px;
+        font-size: 8px;
+    }
+
+    .task-name {
+        font-size: 11px;
+    }
+
+    .task-badge {
+        font-size: 9px;
+        padding: 1px 4px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-sm);
+    }
+
+    .progress-card {
+        padding: var(--space-md);
+        flex-direction: column;
+        text-align: center;
+        gap: var(--space-xs);
+    }
+
+    .progress-card .percentage {
+        font-size: 32px;
+    }
+
+    .progress-card .title {
+        font-size: 13px;
+    }
+
+    .progress-card .date {
+        font-size: 11px;
+    }
+
+    .stat-card {
+        padding: var(--space-md);
+    }
+
+    .stat-card .number {
+        font-size: 24px;
+    }
+
+    .stat-card .label {
+        font-size: 12px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .date-range-select {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .nav-btn {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+}

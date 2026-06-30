@@ -1,0 +1,57 @@
+/* Gantt Chart - Project Selector Bar */
+
+.project-selector-bar {
+    display: flex;
+    gap: var(--space-md);
+    margin-bottom: var(--space-lg);
+    padding: var(--space-md) var(--space-lg);
+    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.project-selector-label {
+    font-size: 14px;
+    color: var(--text-primary);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.project-selector-select {
+    padding: var(--space-sm) var(--space-md);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    background: white;
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    min-width: 250px;
+    max-width: 100%;
+}
+
+.project-selector-select:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 2px 4px rgba(59, 130, 246, 0.1);
+}
+
+.project-selector-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .project-selector-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .project-selector-select {
+        width: 100%;
+        min-width: auto;
+    }
+}

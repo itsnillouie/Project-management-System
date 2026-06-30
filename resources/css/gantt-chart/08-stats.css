@@ -1,0 +1,176 @@
+/* Gantt Chart - Stats Grid and Cards */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-md);
+    margin-bottom: var(--space-2xl);
+}
+
+.stat-card {
+    background: white;
+    border: 2px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg) var(--space-md);
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+    min-height: 120px;
+    overflow: hidden;
+}
+
+/* Animated background gradient overlay */
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.stat-card.to-do {
+    border-color: #3B82F6;
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(59, 130, 246, 0.02) 100%);
+    box-shadow: inset 0 0 20px rgba(59, 130, 246, 0.05), 0 4px 12px rgba(59, 130, 246, 0.1);
+}
+
+.stat-card.to-do::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #3B82F6 0%, #1E40AF 100%);
+}
+
+.stat-card.to-do .label {
+    color: #1E40AF;
+    font-weight: 700;
+}
+
+.stat-card.in-progress {
+    border-color: #F59E0B;
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(245, 158, 11, 0.03) 100%);
+    box-shadow: inset 0 0 20px rgba(245, 158, 11, 0.06), 0 4px 12px rgba(245, 158, 11, 0.12);
+    position: relative;
+}
+
+.stat-card.in-progress::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #F59E0B 0%, #D97706 100%);
+    animation: slideWidth 3s ease-in-out infinite;
+}
+
+@keyframes slideWidth {
+    0%, 100% { width: 4px; }
+    50% { width: 6px; }
+}
+
+.stat-card.in-progress .label {
+    color: #D97706;
+    font-weight: 700;
+}
+
+.stat-card.blocked {
+    border-color: #EF4444;
+    background: linear-gradient(135deg, rgba(239, 68, 68, 0.08) 0%, rgba(239, 68, 68, 0.02) 100%);
+    box-shadow: inset 0 0 20px rgba(239, 68, 68, 0.05), 0 4px 12px rgba(239, 68, 68, 0.1);
+}
+
+.stat-card.blocked::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #EF4444 0%, #DC2626 100%);
+}
+
+.stat-card.blocked .label {
+    color: #DC2626;
+    font-weight: 700;
+}
+
+.stat-card.completed {
+    border-color: #10B981;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(16, 185, 129, 0.03) 100%);
+    box-shadow: inset 0 0 20px rgba(16, 185, 129, 0.05), 0 4px 12px rgba(16, 185, 129, 0.12);
+}
+
+.stat-card.completed::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #10B981 0%, #059669 100%);
+}
+
+.stat-card.completed .label {
+    color: #059669;
+    font-weight: 700;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    border-color: currentColor;
+}
+
+.stat-card.to-do:hover {
+    box-shadow: inset 0 0 24px rgba(59, 130, 246, 0.08), 0 12px 24px rgba(59, 130, 246, 0.16);
+    border-color: #3B82F6;
+}
+
+.stat-card.in-progress:hover {
+    box-shadow: inset 0 0 24px rgba(245, 158, 11, 0.08), 0 12px 24px rgba(245, 158, 11, 0.16);
+    border-color: #F59E0B;
+}
+
+.stat-card.blocked:hover {
+    box-shadow: inset 0 0 24px rgba(239, 68, 68, 0.08), 0 12px 24px rgba(239, 68, 68, 0.16);
+    border-color: #EF4444;
+}
+
+.stat-card.completed:hover {
+    box-shadow: inset 0 0 24px rgba(16, 185, 129, 0.08), 0 12px 24px rgba(16, 185, 129, 0.16);
+    border-color: #10B981;
+}
+
+.stat-card .label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: var(--space-sm);
+    text-transform: uppercase;
+    opacity: 0.85;
+    position: relative;
+    z-index: 1;
+}
+
+.stat-card .number {
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--text-primary);
+    line-height: 1;
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(135deg, var(--text-primary) 0%, var(--text-secondary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
